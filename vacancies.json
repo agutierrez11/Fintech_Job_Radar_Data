@@ -1,5 +1,37 @@
 [
     {
+        "empresa": "GitLab",
+        "puesto": "Strategic Account Executive, Mexico",
+        "ubicacion": "Mexico",
+        "url": "https://jobicy.com/jobs/165967-strategic-account-executive-mexico",
+        "match_score": 1.0,
+        "justificacion": "Sector: Coincide con tu experiencia en COMPLIANCE. Rol: Posición comercial de Account. Ubicación ideal: Mexico."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Embedded Devices Software Solution Sales Account Manager",
+        "ubicacion": "APAC,  EMEA,  LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/158506-embedded-devices-software-solution-sales-account-manager",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sales, account. Ubicación ideal: APAC,  EMEA,  LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Embedded Devices Software Solution Sales Manager (Americas)",
+        "ubicacion": "LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/158511-embedded-devices-software-solution-sales-manager-americas",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sales, manager. Ubicación ideal: LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "GoFasti",
+        "puesto": "1205 - SDR",
+        "ubicacion": "LATAM",
+        "url": "https://jobicy.com/jobs/165492-1205-sdr",
+        "match_score": 0.7,
+        "justificacion": "Rol: Posición comercial de Sdr. Ubicación ideal: LATAM."
+    },
+    {
         "empresa": "Credit Wellness, LLC",
         "puesto": "Inside Sales Contractor",
         "ubicacion": "Worldwide",

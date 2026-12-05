@@ -1,5 +1,21 @@
 [
     {
+        "empresa": "Canonical",
+        "puesto": "Open Source Enterprise Sales Manager - North America",
+        "ubicacion": "LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/154513-open-source-enterprise-sales-manager-north-america",
+        "match_score": 0.8,
+        "justificacion": "Sector: Coincide con tu experiencia en POS. Rol: Posición comercial de Sales, manager. Ubicación ideal: LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Regional SDR Director",
+        "ubicacion": "APAC,  EMEA,  LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/149924-regional-sdr-director",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sdr, director. Ubicación ideal: APAC,  EMEA,  LATAM,  Canada,  USA."
+    },
+    {
         "empresa": "Genius Sports",
         "puesto": "Head of Business Development – Sportsbook, LATAM",
         "ubicacion": "Mexico",
@@ -16,12 +32,36 @@
         "justificacion": "Rol: Posición comercial de Business development, manager. Ubicación ideal: Mexico."
     },
     {
+        "empresa": "Customer.io",
+        "puesto": "Mid-Market Account Executive, Americas",
+        "ubicacion": "LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/158962-mid-market-account-executive-americas-2",
+        "match_score": 0.7,
+        "justificacion": "Rol: Posición comercial de Account. Ubicación ideal: LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "Braze",
+        "puesto": "Business Development Representative, BDR",
+        "ubicacion": "Mexico",
+        "url": "https://jobicy.com/jobs/158897-business-development-representative-bdr-2",
+        "match_score": 0.7,
+        "justificacion": "Rol: Posición comercial de Business development, bd. Ubicación ideal: Mexico."
+    },
+    {
         "empresa": "Metro Vein Centers",
         "puesto": "Bilingual Sales Development Representative - Latin America (Remote Contractor)",
         "ubicacion": "LATAM",
         "url": "https://jobicy.com/jobs/167453-bilingual-sales-development-representative-latin-america-remote-contractor",
         "match_score": 0.7,
         "justificacion": "Rol: Posición comercial de Sales, representative. Ubicación ideal: LATAM."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Open Source Enterprise Sales / Alliances",
+        "ubicacion": "Anywhere",
+        "url": "https://jobicy.com/jobs/154506-open-source-enterprise-sales-alliances",
+        "match_score": 0.45,
+        "justificacion": "Sector: Coincide con tu experiencia en POS. Rol: Posición comercial de Sales. Modalidad: Remoto Global compatible."
     },
     {
         "empresa": "Credit Wellness, LLC",

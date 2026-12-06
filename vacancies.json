@@ -1,67 +1,35 @@
 [
     {
-        "empresa": "Canonical",
-        "puesto": "Open Source Enterprise Sales Manager - North America",
-        "ubicacion": "LATAM,  Canada,  USA",
-        "url": "https://jobicy.com/jobs/154513-open-source-enterprise-sales-manager-north-america",
-        "match_score": 0.8,
-        "justificacion": "Sector: Coincide con tu experiencia en POS. Rol: Posición comercial de Sales, manager. Ubicación ideal: LATAM,  Canada,  USA."
-    },
-    {
-        "empresa": "Canonical",
-        "puesto": "Regional SDR Director",
-        "ubicacion": "APAC,  EMEA,  LATAM,  Canada,  USA",
-        "url": "https://jobicy.com/jobs/149924-regional-sdr-director",
-        "match_score": 0.8,
-        "justificacion": "Rol: Posición comercial de Sdr, director. Ubicación ideal: APAC,  EMEA,  LATAM,  Canada,  USA."
-    },
-    {
-        "empresa": "Genius Sports",
-        "puesto": "Head of Business Development – Sportsbook, LATAM",
-        "ubicacion": "Mexico",
-        "url": "https://jobicy.com/jobs/167464-head-of-business-development-sportsbook-latam",
-        "match_score": 0.8,
-        "justificacion": "Rol: Posición comercial de Business development. Ubicación ideal: Mexico."
-    },
-    {
-        "empresa": "Genius Sports",
-        "puesto": "Business Development Manager - Sportsbook, LATAM",
-        "ubicacion": "Mexico",
-        "url": "https://jobicy.com/jobs/167458-business-development-manager-sportsbook-latam",
-        "match_score": 0.8,
-        "justificacion": "Rol: Posición comercial de Business development, manager. Ubicación ideal: Mexico."
-    },
-    {
-        "empresa": "Customer.io",
-        "puesto": "Mid-Market Account Executive, Americas",
-        "ubicacion": "LATAM,  Canada,  USA",
-        "url": "https://jobicy.com/jobs/158962-mid-market-account-executive-americas-2",
-        "match_score": 0.7,
-        "justificacion": "Rol: Posición comercial de Account. Ubicación ideal: LATAM,  Canada,  USA."
-    },
-    {
-        "empresa": "Braze",
-        "puesto": "Business Development Representative, BDR",
-        "ubicacion": "Mexico",
-        "url": "https://jobicy.com/jobs/158897-business-development-representative-bdr-2",
-        "match_score": 0.7,
-        "justificacion": "Rol: Posición comercial de Business development, bd. Ubicación ideal: Mexico."
-    },
-    {
-        "empresa": "Metro Vein Centers",
-        "puesto": "Bilingual Sales Development Representative - Latin America (Remote Contractor)",
+        "empresa": "Polygon Labs",
+        "puesto": "BD Director, Payments (Mexico & Central America)",
         "ubicacion": "LATAM",
-        "url": "https://jobicy.com/jobs/167453-bilingual-sales-development-representative-latin-america-remote-contractor",
-        "match_score": 0.7,
-        "justificacion": "Rol: Posición comercial de Sales, representative. Ubicación ideal: LATAM."
+        "url": "https://jobicy.com/jobs/167672-bd-director-payments-mexico-central-america",
+        "match_score": 1.0,
+        "justificacion": "Sector: Coincide con tu experiencia en PAYMENT, PAYMENTS, BLOCKCHAIN. Rol: Posición comercial de Bd, director. Ubicación ideal: LATAM."
     },
     {
-        "empresa": "Canonical",
-        "puesto": "Open Source Enterprise Sales / Alliances",
-        "ubicacion": "Anywhere",
-        "url": "https://jobicy.com/jobs/154506-open-source-enterprise-sales-alliances",
-        "match_score": 0.45,
-        "justificacion": "Sector: Coincide con tu experiencia en POS. Rol: Posición comercial de Sales. Modalidad: Remoto Global compatible."
+        "empresa": "JumpCloud",
+        "puesto": "Channel Account Manager, MSP - Mexico",
+        "ubicacion": "Mexico",
+        "url": "https://jobicy.com/jobs/167717-channel-account-manager-msp-mexico",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Account, manager. Ubicación ideal: Mexico."
+    },
+    {
+        "empresa": "Palmstreet",
+        "puesto": "Account Manager, Mexico",
+        "ubicacion": "Mexico",
+        "url": "https://jobicy.com/jobs/167706-account-manager-mexico-2",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Account, manager. Ubicación ideal: Mexico."
+    },
+    {
+        "empresa": "AMBOSS",
+        "puesto": "Institutional Partnership & B2B Sales (Medical Doctor - MD) - Mexico/Latam",
+        "ubicacion": "Mexico",
+        "url": "https://jobicy.com/jobs/167697-institutional-partnership-b2b-sales-medical-doctor-md-mexico-latam",
+        "match_score": 0.7,
+        "justificacion": "Sector: Coincide con tu experiencia en POS. Rol: Posición comercial de Sales, partnership. Ubicación ideal: Mexico."
     },
     {
         "empresa": "Credit Wellness, LLC",

@@ -1,5 +1,45 @@
 [
     {
+        "empresa": "Canonical",
+        "puesto": "Sales Development Representative (Spanish & Portuguese Speaker)",
+        "ubicacion": "LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/161189-sales-development-representative-spanish-portuguese-speaker",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sales, representative. Ubicación ideal: LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Renewals Sales Manager, Americas",
+        "ubicacion": "LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/161187-renewals-sales-manager-americas",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sales, manager. Ubicación ideal: LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "Sales Development Representative",
+        "ubicacion": "LATAM,  Canada,  USA",
+        "url": "https://jobicy.com/jobs/161188-sales-development-representative-16",
+        "match_score": 0.8,
+        "justificacion": "Rol: Posición comercial de Sales, representative. Ubicación ideal: LATAM,  Canada,  USA."
+    },
+    {
+        "empresa": "RootstockLabs Ltd.",
+        "puesto": "Director of Sales",
+        "ubicacion": "LATAM,  Europe",
+        "url": "https://jobicy.com/jobs/168410-director-of-sales-3",
+        "match_score": 0.7,
+        "justificacion": "Rol: Posición comercial de Sales, director. Ubicación ideal: LATAM,  Europe."
+    },
+    {
+        "empresa": "Canonical",
+        "puesto": "LATAM Enterprise Account Executive - Spanish speaker",
+        "ubicacion": "LATAM",
+        "url": "https://jobicy.com/jobs/161102-latam-enterprise-account-executive-spanish-speaker",
+        "match_score": 0.7,
+        "justificacion": "Rol: Posición comercial de Account. Ubicación ideal: LATAM."
+    },
+    {
         "empresa": "Credit Wellness, LLC",
         "puesto": "Inside Sales Contractor",
         "ubicacion": "Worldwide",
